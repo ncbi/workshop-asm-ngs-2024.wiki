@@ -1,1 +1,0 @@
-[Google BigQuery](https://cloud.google.com/bigquery/docs/introduction) is a SQL Database product on Google Cloud that allows the querying of very large datasets using common relational SQL queries. It is a column based 

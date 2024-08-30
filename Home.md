@@ -6,12 +6,12 @@
 - MicroBIGG-E
 
 - BigQuery
--- Introduction to BigQuery
--- Isolates Browser
--- MicroBIGG-E
--- Geography US States
--- Carbapenem resistant, but no mechanism
--- AST Browser
+  - Introduction to BigQuery
+  - Isolates Browser
+  - MicroBIGG-E
+  - Geography US States
+  - Carbapenem resistant, but no mechanism
+  - AST Browser
 
 # Datasets
 

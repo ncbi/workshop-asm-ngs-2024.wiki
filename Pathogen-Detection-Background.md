@@ -7,8 +7,11 @@ The system provides two major automated real-time analyses: 1) it quickly cluste
 In this workshop we will be giving you a brief introduction to Pathogen Detection data and how to access it both on the web and using Google Cloud's BigQuery service.
 
 # Learning Objectives
+
 - Understand the layout of the Pathogen Detection website and how to find the documentation and ask for help
 - Demonstrate how isolates data are represented in the Isolates Browser and have a basic familiarity with Isolates Browser searches
-- Know how to download data from the isolates browser for custom analysis and reporting
+- Be able to download data from the isolates browser for custom analysis and reporting
 - Know how to search to the MicroBIGG-E and AST Browsers
-- Know how to 
+- Know how to access Pathogen Detection data in Google Cloud
+- Know how to run simple queries against Pathogen Detection Data in BigQuery
+

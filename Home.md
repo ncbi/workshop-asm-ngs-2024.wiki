@@ -1,6 +1,7 @@
 
 # [Pathogen Detection](https://www.ncbi.nlm.nih.gov/pathogens/)
 
+- [[Introduction to Pathogen Detection]]
 - Isolates Browser
   - Outbreak?
 - AST Browser

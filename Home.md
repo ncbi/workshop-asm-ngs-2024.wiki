@@ -9,7 +9,7 @@
   - E. Coli resistant to carbapenems
     - Summarize by element and subclass
 - BigQuery
-  - Introduction to BigQuery
+  - Get started with [[BigQuery for Pathogen Detection]]
   - Isolates Browser
   - MicroBIGG-E
   - Geography US States

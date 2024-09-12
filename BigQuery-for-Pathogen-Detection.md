@@ -24,7 +24,7 @@ the Pin a project box and click __STAR__.
 ![Click Star a project by name](add_data.png)
 
 ### 3. Enter ncbi-pathogen-detect into the __Star a project__ box and click __STAR__
-![Enter ncbi-pathogen-detect](start_a_project.png)
+![Enter ncbi-pathogen-detect](star_a_project.png)
 
 # Step 4: Take a look at the tables available in the pdbrowser dataset
 

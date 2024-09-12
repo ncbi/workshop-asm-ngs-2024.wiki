@@ -17,18 +17,35 @@ on the left side of the screen, in the Explorer panel.
 Next, select __Star a project by name__ and paste __ncbi-pathogen-detect__ into
 the Pin a project box and click __STAR__.
 
-## 1. Click __+ Add__ 
+### 1. Click __+ Add__ 
 ![Click Add](bigquery_data_explorer.png)
 
-## 2. Click __Star a project by name__
-![Click Star a project by name](star_a_project.png)
+### 2. Click __Star a project by name__
+![Click Star a project by name](add_data.png)
 
-## 3. Enter ncbi-pathogen-detect into the __Star a project__ box and click __STAR__
-![Enter ncbi-pathogen-detect](add_data.png)
+### 3. Enter ncbi-pathogen-detect into the __Star a project__ box and click __STAR__
+![Enter ncbi-pathogen-detect](start_a_project.png)
 
+# Step 4: Take a look at the tables available in the pdbrowser dataset
 
+You can get to a view of the structure of a table by clicking on the tables in t
+he Data Explorer, for example `ncbi-pathogen-detect.pdbrowser.microbigge`.
+![Use the Data Explorer to get information about the BigQuery table](bigquery_view_details.png "Click triangles to expand and select microbigge table"
+)<br/>
+Click the Triangles (<span style="color:red">1</span>) to expand and show the co
+llection. Click the microbigge table (<span style="color:red">2</span>) to view
+information about that table.
 
-# Step 1 Follow our [Getting Started with BigQuery](https://www.ncbi.nlm.nih.gov/pathogens/docs/getting_started_bigquery/) instructions
+Within the table information panel you can click __SCHEMA__ to list the fields a
+nd __PREVIEW__ to show some sample data from the table.
 
-# Step 2 
+# Step 5: Run an example query 
+
+Click the __*Untitled query__ tab and enter the following query, notice that the table `\`ncbi-pathogen-detect.pdbrowser.microbigge\`` is enclosed in backticks (the character under the ~ on the keyboard), then press __Run__ to run the query and get the results.
+
+```
+select count(distinct(biosample_acc)) from `ncbi-pathogen-detect.pdbrowser.microbigge`
+```
+
+![Enter the query and press Run](bigquery_example_first_query.png "Don't forget to press Run")
 

@@ -11,6 +11,7 @@
     - Summarize by element and subclass
 - BigQuery
   - Get started with [[BigQuery for Pathogen Detection]]
+  - [[Exercises|PD exercises]]
   - Isolates Browser
   - MicroBIGG-E
   - Geography US States

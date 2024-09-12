@@ -2,9 +2,12 @@
 # [Pathogen Detection](https://www.ncbi.nlm.nih.gov/pathogens/)
 
 - Isolates Browser
+  - Outbreak?
 - AST Browser
+  - Acinetobacter Tobramycin
 - MicroBIGG-E
-
+  - E. Coli resistant to carbapenems
+    - Summarize by element and subclass
 - BigQuery
   - Introduction to BigQuery
   - Isolates Browser

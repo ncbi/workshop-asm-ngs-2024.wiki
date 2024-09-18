@@ -69,5 +69,7 @@ join `ncbi-2024-amr-codeathon.pdbrowser.ast` ast2
 order by ast1.biosample_acc, ast1.mic, ast1.platform
 ```
 
+![Results for MICs that conflict](bigquery-differential-results-tobramycin.png " Different platforms can give different MIC values, but also may make different SIR calls for the same MIC")
+
 
 

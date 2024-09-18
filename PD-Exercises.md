@@ -71,7 +71,7 @@ order by ast1.biosample_acc, ast1.mic, ast1.platform
 
 ![Results for MICs that conflict](bigquery-differential-results-tobramycin.png " Different platforms can give different MIC values, but also may make different SIR calls for the same MIC")
 
-## 6. What is the distribution of MICs for tobramycin resistant isolates?
+## 6. What is the distribution of MICs for tobramycin resistant _A. baumannii_?
 
 MIC cutoffs can change, and submitters may make mistakes. As of 2023, the CLSI cutoff MIC for tobramycin resistance in Pseudomonas aeruginosa is 8 μg/mL. This means that isolates with a MIC of 8 μg/mL or higher are considered resistant to tobramycin.
 
@@ -80,7 +80,7 @@ select mic, count(1), standard
 from `ncbi-2024-amr-codeathon.pdbrowser.ast`
 where antibiotic = 'tobramycin'
 and phenotype = 'resistant'
-and taxgroup_name = 'Pseudomonas aeruginosa'
+and taxgroup_name = 'Acinetobacter baumannii'
 group by mic, standard
 order by mic
 ```
@@ -91,7 +91,7 @@ order by mic
 select mic, phenotype, count(1), standard
 from `ncbi-2024-amr-codeathon.pdbrowser.ast`
 where antibiotic = 'tobramycin'
-and taxgroup_name = 'Pseudomonas aeruginosa'
+and taxgroup_name = 'Acinetobacter baumannii'
 group by mic, phenotype, standard
 order by mic, phenotype
 ```

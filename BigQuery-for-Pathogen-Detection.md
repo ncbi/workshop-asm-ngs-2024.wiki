@@ -41,7 +41,7 @@ nd __PREVIEW__ to show some sample data from the table.
 
 # Step 5: Run an example query 
 
-Click the __*Untitled query__ tab and enter the following query, notice that the table `\`ncbi-pathogen-detect.pdbrowser.microbigge\`` is enclosed in backticks (the character under the ~ on the keyboard), then press __Run__ to run the query and get the results.
+Click the __*Untitled query__ tab and enter the following query, notice that the table `` `ncbi-pathogen-detect.pdbrowser.microbigge` `` is enclosed in backticks (the character under the ~ on the keyboard), then press __Run__ to run the query and get the results.
 
 ```
 select count(distinct(biosample_acc)) from `ncbi-pathogen-detect.pdbrowser.microbigge`

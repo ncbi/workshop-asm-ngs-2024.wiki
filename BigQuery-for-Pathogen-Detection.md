@@ -1,6 +1,6 @@
 # Step 1: Go to <https://console.cloud.google.com> and log into your account using the google account email address you provided to us.
 
-You may have to click through some EUL text.
+You may have to click through some EULA text.
 
 # Step 2: Go to the BigQuery SQL Workspace
 

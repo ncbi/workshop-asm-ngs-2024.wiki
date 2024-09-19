@@ -3,12 +3,12 @@
 
 - [[Introduction to Pathogen Detection]]
 - Isolates Browser
-  - Outbreak?
-- AST Browser
   - Acinetobacter Tobramycin
-- MicroBIGG-E
+- AST Browser
   - E. Coli resistant to carbapenems
     - Summarize by element and subclass
+- MicroBIGG-E
+  - genes_on_contig in Pseudomonas
 - BigQuery
   - Get started with [[BigQuery for Pathogen Detection]]
   - [[Exercises|PD exercises]]

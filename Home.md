@@ -12,11 +12,6 @@
 - BigQuery
   - Get started with [[BigQuery for Pathogen Detection]]
   - [[Exercises|PD exercises]]
-  - Isolates Browser
-  - MicroBIGG-E
-  - Geography US States
-  - Carbapenem resistant, but no mechanism
-  - AST Browser
 
 # Datasets
 

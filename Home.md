@@ -2,7 +2,7 @@
 # [Pathogen Detection](https://www.ncbi.nlm.nih.gov/pathogens/)
 
 - [[Introduction to Pathogen Detection]]
-- Isolates Browser
+- [[Isolates Browser]]
   - Acinetobacter Tobramycin
 - AST Browser
   - E. Coli resistant to carbapenems

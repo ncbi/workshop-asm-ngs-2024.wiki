@@ -100,7 +100,7 @@ order by mic, phenotype
 
 Above we replicated some of the things that Mike showed you how to do in the browsers. SQL has additional analysis capabilities that arent reflected in the browsers. For example we can link between tables to find isolates that are phenotypically resistant to a drug but don't have any resistance elements for that drug.
 
-## 7. Find carbapenem resistant isolates with no carbapenem resistance elements identified by AMRFinderPlus
+## 8. Find carbapenem resistant isolates with no carbapenem resistance elements identified by AMRFinderPlus
 
 ```
 SELECT isolates.target_acc,

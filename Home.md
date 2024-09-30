@@ -11,7 +11,7 @@
   - genes_on_contig in Pseudomonas
 - BigQuery
   - Get started with [[BigQuery for Pathogen Detection]]
-  - [[Exercises|PD exercises]]
+  - [[Exercises|PD BQ exercises]]
 
 # Datasets
 

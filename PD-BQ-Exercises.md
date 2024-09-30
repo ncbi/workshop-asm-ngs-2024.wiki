@@ -4,7 +4,7 @@ These are live data, so the numbers here could change as isolates are added to t
 
 ## 1. How many _Acinetobacter baumannii_ are there in the Isolates Browser
 
-```
+```SQL
 select count(1) 
 from `ncbi-pathogen-detect.pdbrowser.isolates`
 where taxgroup_name = 'Acinetobacter baumannii'

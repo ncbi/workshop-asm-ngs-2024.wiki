@@ -14,7 +14,7 @@ You should get a number ~ 36,000
 
 ## 2. How many of those _A. baumannii_ have public assemblies?
 
-```
+```SQL
 select count(1)
 from `ncbi-pathogen-detect.pdbrowser.isolates`
 where taxgroup_name = 'Acinetobacter baumannii'
@@ -25,7 +25,7 @@ You should get a number ~ 30,000
 
 ## 3. How many have AST results for tobramycin?
 
-```
+```SQL
 select count(1)
 from `ncbi-pathogen-detect.pdbrowser.isolates` i
 where taxgroup_name = 'Acinetobacter baumannii'
@@ -43,7 +43,7 @@ I got 811 at the time of writing this
 
 We can also search the AST data
 
-```
+```SQL
 select count(distinct(ast1.biosample_acc))
 from `ncbi-2024-amr-codeathon.pdbrowser.ast` ast1
 join `ncbi-2024-amr-codeathon.pdbrowser.ast` ast2 
@@ -57,7 +57,7 @@ join `ncbi-2024-amr-codeathon.pdbrowser.ast` ast2
 
 ## 5. Take a look at the MICs for results that conflict
 
-```
+```SQL
 select distinct ast1.target_acc, ast1.biosample_acc, ast1.phenotype, 
     ast1.mic, ast1.standard, ast1.platform
 from `ncbi-2024-amr-codeathon.pdbrowser.ast` ast1
@@ -75,7 +75,7 @@ order by ast1.biosample_acc, ast1.mic, ast1.platform
 
 MIC cutoffs can change, and submitters may make mistakes. As of 2023, the CLSI cutoff MIC for tobramycin resistance in Pseudomonas aeruginosa is 8 μg/mL. This means that isolates with a MIC of 8 μg/mL or higher are considered resistant to tobramycin.
 
-```
+```SQL
 select mic, count(1), standard
 from `ncbi-2024-amr-codeathon.pdbrowser.ast`
 where antibiotic = 'tobramycin'
@@ -87,7 +87,7 @@ order by mic
 
 ## 7. What MICs do people call susceptible and resistant for tobramycin?
 
-```
+```SQL
 select mic, phenotype, count(1), standard
 from `ncbi-2024-amr-codeathon.pdbrowser.ast`
 where antibiotic = 'tobramycin'
@@ -102,7 +102,7 @@ Above we replicated some of the things that Mike showed you how to do in the bro
 
 ## 7. Find carbapenem resistant isolates with no carbapenem resistance elements identified by AMRFinderPlus
 
-```
+```SQL
 SELECT isolates.target_acc,
   ARRAY(select AS STRUCT antibiotic, phenotype from UNNEST(AST_phenotypes) WHERE  antibiotic LIKE "%penem") AST
 FROM `ncbi-pathogen-detect.pdbrowser.isolates` isolates

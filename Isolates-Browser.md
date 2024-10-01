@@ -10,7 +10,7 @@ Login to NCBI account if you have not already done so. This is necessary to be a
 * Go to Organism group; note there are two species–also note counts of isolates in each species
 * Select "Acinetobacter baumannii" box
 ![](https://github.com/ncbi/workshop-asm-ngs-2024/blob/main/images/IsolatesBrowserimage1-2v1.png)
-Now all _A. baumannii_ isolates with conflicting phenotypes will be displayed. This display can download as a .tsv file.
+Now all _A. baumannii_ isolates with conflicting phenotypes will be displayed. This display can be downloaded as a .tsv file.
 [](https://github.com/ncbi/workshop-asm-ngs-2024/blob/main/images/IsolatesBrowserimage1-3v1.png)
 
 Click Cross-Browser Selection button, and then select MicroBIGG-E, so we can look at the resistance elements.

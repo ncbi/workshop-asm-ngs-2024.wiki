@@ -4,7 +4,7 @@
 - [[Introduction to Pathogen Detection]]
 - [[Isolates Browser]]
   - Acinetobacter Tobramycin
-- AST Browser
+- [[E. coli resistant to meropenem–AST Browser]]
   - E. Coli resistant to carbapenems
     - Summarize by element and subclass
 - MicroBIGG-E

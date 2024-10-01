@@ -6,5 +6,10 @@ Use the line command below to identify contigs containing sul1, qacEdelta1, aadA
 line command: genes_on_contig:sul1 AND genes_on_contig:qacEdelta1 AND genes_on_contig:aadA1 AND genes_on_contig:blaOXA-10
 link: [[https://www.ncbi.nlm.nih.gov/pathogens/microbigge/#genes_on_contig:sul1%20AND%20genes_on_contig:qacEdelta1%20AND%20genes_on_contig:aadA1%20AND%20genes_on_contig:blaOXA-10]]
 
+As with the tables in other browsers, the table can be downloaded as a .tsv, but users also can download the contigs themselves, along with the sequences (protein and nucleotide) of the elements themselves:
+
+![](https://github.com/ncbi/workshop-asm-ngs-2024/blob/main/images/MicrobiggEimage1-v1.png)
+
 Do any of these contigs also contain blaNDM-1?
+
 Go to Filters, select "Element symbol", and then enter "blaNDM-1" into the search bar. This will display the number of the selected contigs with blaNDM-1.

@@ -3,7 +3,7 @@
 
 - [[Introduction to Pathogen Detection]]
 - [[Isolates Browser]]
-- [[E. coli resistant to meropenem–AST Browser]]
+- [[E. coli resistant to meropenem-AST Browser]]
 - MicroBIGG-E
   - genes_on_contig
 - BigQuery

@@ -1,5 +1,6 @@
 Here, we will look for _Escherichia coli_ that have an MIC >= 2 versus the antibiotic meropenem. These are isolates that either have a resistant or intermediate susceptibility phenotype. 
 
+
 1. Go the AST Browser: https://www.ncbi.nlm.nih.gov/pathogens/ast/#
 1. In Filters, select "Organism group", and then select "E. coli and Shigella"
 1. In Filters, select "Antibiotic", and then select "meropenem"

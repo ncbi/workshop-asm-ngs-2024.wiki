@@ -1,5 +1,5 @@
 
-# [Pathogen Detection](https://www.ncbi.nlm.nih.gov/pathogens/)
+# [NCBI Pathogen Detection](https://www.ncbi.nlm.nih.gov/pathogens/)
 
 - [[Introduction to Pathogen Detection]]
 - [[Isolates Browser]]

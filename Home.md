@@ -15,6 +15,7 @@
 - Accessing NCBI Pathogen Detection data using BigQuery in Google Cloud
   - Get started with [[1d BigQuery for Pathogen Detection]]
   - [[1e Exercises|1e PD BQ exercises]]
+- [Useful links for more information](4.-Some-Useful-Links#pathogen-detection)
 
 ## 2 Datasets
 
@@ -24,7 +25,7 @@
 - [[Using SRAToolkit to retrieve Data]]
 - [[Examining Assemblies from SRA Normalized and Lite Format Files]]
 
-## [4 Some Useful Links](https://github.com/ncbi/workshop-asm-ngs-2024/wiki/4.-Some-Useful-Links)
+## [[4 Some Useful Links]]
 
 -------------------------
 # Don't have a cloud account?

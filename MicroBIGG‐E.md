@@ -5,6 +5,7 @@ Go to MicroBIGG-E: [[https://www.ncbi.nlm.nih.gov/pathogens/microbigge/]]
 Use the line command below to identify contigs containing _sul1_, _qacEdelta1_, _aadA1_, _blaOXA-10_.
 
 line command: `genes_on_contig:sul1 AND genes_on_contig:qacEdelta1 AND genes_on_contig:aadA1 AND genes_on_contig:blaOXA-10`
+
 link: [[https://www.ncbi.nlm.nih.gov/pathogens/microbigge/#genes_on_contig:sul1%20AND%20genes_on_contig:qacEdelta1%20AND%20genes_on_contig:aadA1%20AND%20genes_on_contig:blaOXA-10]]
 
 As with the tables in other browsers, the table can be downloaded as a .tsv file, but users also can download the contigs themselves, along with the sequences (protein and nucleotide) of the elements themselves:

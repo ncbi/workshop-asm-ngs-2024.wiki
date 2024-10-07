@@ -4,7 +4,7 @@
 
 # Workshop
 ---------------
-# 1 [NCBI Pathogen Detection](https://www.ncbi.nlm.nih.gov/pathogens/)
+## 1 [NCBI Pathogen Detection](https://www.ncbi.nlm.nih.gov/pathogens/)
 
 - [[Introduction to Pathogen Detection]]
 - [[Isolates Browser]]
@@ -15,9 +15,9 @@
   - Get started with [[BigQuery for Pathogen Detection]]
   - [[Exercises|PD BQ exercises]]
 
-# 2 Datasets
+## 2 Datasets
 
-# 3 SRA
+## 3 SRA
 - [[Searching SRA via the Web]]
 - [[Searching SRA via GCP BigQuery]]
 - [[Using SRAToolkit to retrieve Data]]

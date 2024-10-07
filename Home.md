@@ -13,7 +13,7 @@
 # Datasets
 
 # SRA
-[[Searching SRA via the Web]]
-[[Searching SRA via GCP BigQuery]]
-[[Using SRAToolkit to retrieve Data]]
-[[Examining Assemblies from SRA Normalized and Lite Format Files]]
+- [[Searching SRA via the Web]]
+- [[Searching SRA via GCP BigQuery]]
+- [[Using SRAToolkit to retrieve Data]]
+- [[Examining Assemblies from SRA Normalized and Lite Format Files]]

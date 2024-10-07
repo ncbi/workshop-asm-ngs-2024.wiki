@@ -2,6 +2,11 @@
 
 These are live data, so the numbers here could change as isolates are added to the system or withdrawn by submitters.
 
+** NEEDS UPDATE**
+SQL tutorials, you can google
+If you need an introduction to BigQuery https://cloud.google.com/bigquery/docs/introduction-sql
+Gemini - 
+
 ## 1. How many _Acinetobacter baumannii_ are there in the Isolates Browser
 
 ```SQL

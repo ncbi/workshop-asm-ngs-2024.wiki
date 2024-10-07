@@ -1,5 +1,7 @@
+### Background
 Historically, identifying tobramycin resistance in _Acinetobacter baumannii_ has been difficult using automated methods. Here we will look for _A. baumannii_ isolates that have conflicting phenotypes (i.e., resistance with one method and susceptibility with another method). 
 
+### Exercises
 Login to NCBI account if you have not already done so. This is necessary to be able to do some of the exercises below.
 
 * Go to Isolates Browser: [[https://www.ncbi.nlm.nih.gov/pathogens/isolates/]]

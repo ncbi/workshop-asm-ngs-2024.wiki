@@ -7,8 +7,8 @@
 
 ## 1 [NCBI Pathogen Detection](https://www.ncbi.nlm.nih.gov/pathogens/)
 
-- [[Introduction to Pathogen Detection]]
-- [[Isolates Browser]]
+- [[1 Introduction to Pathogen Detection]]
+- [[1a Isolates Browser]]
 - [E. coli resistant to meropenem-AST Browser](E.-coli-resistant-to-meropenem‐Antibiotic-Susceptibility-Test-(AST)-Browser)
 - [[MicroBIGG-E]]
   - genes_on_contig

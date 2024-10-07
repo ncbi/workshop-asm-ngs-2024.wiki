@@ -96,6 +96,8 @@ group by mic, phenotype, standard
 order by mic, phenotype
 ```
 
+Notice that at an MIC of 8 there are both intermediate and resistant calls because of changes to the CLSI standard over time.
+
 # Linking between tables using "join"
 
 Above we replicated some of the things that Mike showed you how to do in the browsers. As you have seen above with the joins, SQL has additional analysis capabilities that arent reflected in the browsers. For example we can link between tables to find isolates that are phenotypically resistant to a drug but don't have any resistance elements for that drug.
@@ -110,7 +112,8 @@ from `ncbi-pathogen-detect.pdbrowser.ast` ast
 where ast.antibiotic = 'meropenem'
 and ast.mic >= 2
 ```
-You should get about 
+
+I got 1,684 rows of meropenem resistance tests at the time of this writing.
 
 SQL joins allow you to merge the data from two tables. We can "join" the AST table data from the above query to the MicroBIGG-E table to identify the isolates that don't have a carbapenem resistance gene or point mutation?
 
@@ -126,23 +129,33 @@ where ast.antibiotic = 'meropenem'
 and ast.mic >= 2
 
 and mb.subclass is NULL -- no rows from mb match the requirements for the join
+order by target_acc
 ```
 
-## 9. Find all carbapenem resistant isolates with no carbapenem resistance elements identified by AMRFinderPlus
+I got 738 resistant tests for isolates without any "CARBAPENEM" resistance elements from MicroBIGG-E. 
+
+## 10. Join to the isolates browser to make sure AMRFinderPlus results are in MicroBIGG-E
+
+One complication is that not all isolates have their AMRFinderPlus results in MicroBIGG-E, so the more refined way to do this is to also link to the `isolates` table to make sure that those isolates have results in MicroBIGG-E (they have public assembly accessions and AMRFinderPlus runs).
+
 
 ```SQL
-SELECT isolates.target_acc,
-  ARRAY(select AS STRUCT antibiotic, phenotype from UNNEST(AST_phenotypes) WHERE  antibiotic LIKE "%penem") AST
-FROM `ncbi-pathogen-detect.pdbrowser.isolates` isolates
-LEFT JOIN `ncbi-pathogen-detect.pdbrowser.microbigge` microbigge
-  ON isolates.target_acc = microbigge.target_acc
-  AND microbigge.subclass = 'CARBAPENEM' -- Only carbapenem genes / point mutations
-WHERE
-  (SELECT count(1) FROM unnest(AST_phenotypes) AS ast
-    WHERE antibiotic like "%penem" AND phenotype = 'resistant') >= 1
-  AND isolates.amrfinderplus_version IS NOT NULL -- AMRFinderPlus was run on this target
-  AND isolates.asm_acc IS NOT NULL -- AMRFinderPlus results should be in MicroBIGG-E because assembly is public
-  AND microbigge.subclass IS NULL -- There are no rows in MicroBIGG-E with subclass = CARBAPENEM
-ORDER BY isolates.target_acc
+select ast.target_acc, ast.biosample_acc, ast.antibiotic, ast.measurement_sign, ast.mic
+from `ncbi-pathogen-detect.pdbrowser.ast` ast
+left join `ncbi-pathogen-detect.pdbrowser.microbigge` mb -- all rows from ast and any matching rows from mb
+  on mb.target_acc = ast.target_acc
+  and mb.subclass = 'CARBAPENEM'
+inner join `ncbi-pathogen-detect.pdbrowser.isolates` i
+  on i.target_acc = ast.target_acc
+  and i.amrfinderplus_version is not NULL -- AMRFinderPlus was run
+  and i.asm_acc is not NULL -- There are public assemblies in GenBank
+where ast.antibiotic = 'meropenem'
+and ast.mic >= 2
+and mb.subclass is NULL -- no rows from mb match the requirements for the join
+order by target_acc
+
 ```
+
+Now I get 262 isolates with those characteristics.
+
 

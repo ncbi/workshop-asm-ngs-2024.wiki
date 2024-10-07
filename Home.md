@@ -4,6 +4,8 @@
 
 # Workshop
 ---------------
+## 0 Set-up
+
 ## 1 [NCBI Pathogen Detection](https://www.ncbi.nlm.nih.gov/pathogens/)
 
 - [[Introduction to Pathogen Detection]]

@@ -10,11 +10,11 @@
 - [[1 Introduction to Pathogen Detection]]
 - [[1a Isolates Browser]]
 - [1b E. coli resistant to meropenem-AST Browser](1b-E.-coli-resistant-to-meropenem‐Antibiotic-Susceptibility-Test-(AST)-Browser)
-- [[MicroBIGG-E]]
+- [[1c MicroBIGG-E]]
   - genes_on_contig
 - Accessing NCBI Pathogen Detection data using BigQuery in Google Cloud
-  - Get started with [[BigQuery for Pathogen Detection]]
-  - [[Exercises|PD BQ exercises]]
+  - Get started with [[1d BigQuery for Pathogen Detection]]
+  - [[1e Exercises|1e PD BQ exercises]]
 
 ## 2 Datasets
 

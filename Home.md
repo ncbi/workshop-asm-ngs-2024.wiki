@@ -4,7 +4,7 @@
 
 # Workshop
 ---------------
-## 0 Set-up
+## [0 Set-up](https://github.com/ncbi/workshop-asm-ngs-2024/wiki/0.-Set%E2%80%90up)
 
 ## 1 [NCBI Pathogen Detection](https://www.ncbi.nlm.nih.gov/pathogens/)
 

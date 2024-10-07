@@ -6,7 +6,7 @@
 - [E. coli resistant to meropenem-AST Browser](E.-coli-resistant-to-meropenem‐Antibiotic-Susceptibility-Test-(AST)-Browser)
 - MicroBIGG-E
   - genes_on_contig
-- Accessing Pathogen data using BigQuery in Google Cloud
+- Accessing NCBI Pathogen Detection data using BigQuery in Google Cloud
   - Get started with [[BigQuery for Pathogen Detection]]
   - [[Exercises|PD BQ exercises]]
 

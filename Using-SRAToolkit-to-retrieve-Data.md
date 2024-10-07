@@ -1,5 +1,26 @@
 # Using SRAToolkit to get a FASTQ file
 
+    prefetch SRR9854072 
+
+    fasterq-dump SRR9854072
+
+## What File Format was retrieved?
+
+    head SRR9854072_1.fastq
+
+# Using the SDL Service to Find Locations for File-Types for an Accession
+
+    wget -q "https://locate.ncbi.nlm.nih.gov/sdl/2/retrieve?acc=SRR9854072&accept-alternate-locations=yes" -O - | jq -r '.result[].files[].locations[] | [.service, .region, .link] | @tsv' | column -t
+
+# Using toolkit to retrieve data from a specific location
+
+    prefetch https://sra-download-internal.ncbi.nlm.nih.gov/sos5/sra-pub-zq-16/SRR009/854/SRR9854072.sralite.1
+
+    fasterq-dump SRR9854072
+
+# Using CSP CLI to copy data
+
+    gcp cp https://storage.googleapis.com/sra-pub-zq-102/SRR9854072/SRR9854072.zq.1
 
 -----------------------------------
 # Generally for most machines where fastq is the expected output we would recommend using prefetch then fasterq-dump.

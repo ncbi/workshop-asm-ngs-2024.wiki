@@ -1,4 +1,9 @@
 
+# Workshop goals
+---------------
+
+# Workshop
+---------------
 # 1 [NCBI Pathogen Detection](https://www.ncbi.nlm.nih.gov/pathogens/)
 
 - [[Introduction to Pathogen Detection]]
@@ -17,3 +22,25 @@
 - [[Searching SRA via GCP BigQuery]]
 - [[Using SRAToolkit to retrieve Data]]
 - [[Examining Assemblies from SRA Normalized and Lite Format Files]]
+
+-------------------------
+
+# Don't have a cloud account?
+-----------------------------
+NIH [Science and Technology Research Infrastructure for Discovery,
+Experimentation, and Sustainability (STRIDES) Initiative](https://datascience.nih.gov/strides) has launched a new NIH
+Cloud Lab program that lets you experiment with using cloud for your research.
+You can request a GCP or AWS account, and will receive $500 and three months,
+in addition to access to biomedical tutorials that walk you through common
+cloud-based research use cases. This is available to intramural researchers
+currently but expect it to be ready for extramural researchers in the coming
+months. Learn more via this link- <https://cloud.nih.gov/resources/cloudlab/>
+
+# Has this been useful?
+-----------------------
+
+Please let us know at suggest@ncbi.nlm.nih.gov if this has been useful and if you're using any of these resources in your work and especially if you use these resources in your publications.
+
+# Post-workshop updates
+-----------------------
+

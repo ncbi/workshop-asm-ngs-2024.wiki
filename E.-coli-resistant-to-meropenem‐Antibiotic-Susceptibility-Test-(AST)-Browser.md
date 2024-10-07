@@ -5,7 +5,8 @@ Go the AST Browser: [https://www.ncbi.nlm.nih.gov/pathogens/ast/#](https://www.n
 1. In Filters, select "Antibiotic", and then select "meropenem"
 1. In Filters, select "MIC", and then toggle the range pulldown menu to ">=", then enter "2" in the adjacent cell. Then click the checkmark.
 
-* line command: ```
+* line command: 
+```
 taxgroup_name:("E.coli and Shigella") AND ANTIBIOTICS:("meropenem") AND (measurement_sign:(">=" "==") AND mic:[2 TO *])
 ```
 * Link: [[https://www.ncbi.nlm.nih.gov/pathogens/ast/#taxgroup_name:(%22E.coli%20and%20Shigella%22)%20AND%20ANTIBIOTICS:(%22meropenem%22)%20AND%20(measurement_sign:(%22%3E=%22%20%22==%22)%20AND%20mic:[2%20TO%20*])]]

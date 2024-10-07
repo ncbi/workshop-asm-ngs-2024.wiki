@@ -39,29 +39,29 @@ I got 811 at the time of writing this
 
 ## 4. How many have AST results for tobramycin that conflict?
 
-** need to change the table location **
-
-We can also search the AST data
+The AST browser has data from antibiotic susceptibility tests (AST), including several tests of the drug meropenem. We can search that table and "join" it with itself to identify isolates with conflicting data.
 
 ```SQL
 select count(distinct(ast1.biosample_acc))
-from `ncbi-2024-amr-codeathon.pdbrowser.ast` ast1
-join `ncbi-2024-amr-codeathon.pdbrowser.ast` ast2 
+from `ncbi-pathogen-detect.pdbrowser.ast` ast1
+join `ncbi-pathogen-detect.pdbrowser.ast` ast2 
     on ast1.biosample_acc = ast2.biosample_acc 
     and ast1.phenotype != ast2.phenotype
     and ast1.antibiotic = 'tobramycin'
     and ast2.antibiotic = 'tobramycin'
 ```
 
-148 isolates have multiple tobramycin test results that are different from each other
+148 isolates had multiple tobramycin test results that are different from each other
 
 ## 5. Take a look at the MICs for results that conflict
+
+The same thing as above, just looking at the data
 
 ```SQL
 select distinct ast1.target_acc, ast1.biosample_acc, ast1.phenotype, 
     ast1.mic, ast1.standard, ast1.platform
-from `ncbi-2024-amr-codeathon.pdbrowser.ast` ast1
-join `ncbi-2024-amr-codeathon.pdbrowser.ast` ast2
+from `ncbi-pathogen-detect.pdbrowser.ast` ast1
+join `ncbi-pathogen-detect.pdbrowser.ast` ast2
     on ast1.biosample_acc = ast2.biosample_acc
     and ast1.phenotype != ast2.phenotype
     and ast1.antibiotic = 'tobramycin'
@@ -77,7 +77,7 @@ MIC cutoffs can change, and submitters may make mistakes. As of 2023, the CLSI c
 
 ```SQL
 select mic, count(1), standard
-from `ncbi-2024-amr-codeathon.pdbrowser.ast`
+from `ncbi-pathogen-detect.pdbrowser.ast`
 where antibiotic = 'tobramycin'
 and phenotype = 'resistant'
 and taxgroup_name = 'Acinetobacter baumannii'
@@ -89,18 +89,46 @@ order by mic
 
 ```SQL
 select mic, phenotype, count(1), standard
-from `ncbi-2024-amr-codeathon.pdbrowser.ast`
+from `ncbi-pathogen-detect.pdbrowser.ast`
 where antibiotic = 'tobramycin'
 and taxgroup_name = 'Acinetobacter baumannii'
 group by mic, phenotype, standard
 order by mic, phenotype
 ```
 
-# Linking between tables
+# Linking between tables using "join"
 
-Above we replicated some of the things that Mike showed you how to do in the browsers. SQL has additional analysis capabilities that arent reflected in the browsers. For example we can link between tables to find isolates that are phenotypically resistant to a drug but don't have any resistance elements for that drug.
+Above we replicated some of the things that Mike showed you how to do in the browsers. As you have seen above with the joins, SQL has additional analysis capabilities that arent reflected in the browsers. For example we can link between tables to find isolates that are phenotypically resistant to a drug but don't have any resistance elements for that drug.
 
-## 8. Find carbapenem resistant isolates with no carbapenem resistance elements identified by AMRFinderPlus
+## 8. Find isolates tested for meropenem resistance with mic >= 2
+
+The AST browser has data from antibiotic susceptibility tests (AST), including several tests of the drug meropenem.
+
+```SQL
+select ast.target_acc, ast.biosample_acc, ast.antibiotic, ast.measurement_sign, ast.mic
+from `ncbi-pathogen-detect.pdbrowser.ast` ast
+where ast.antibiotic = 'meropenem'
+and ast.mic >= 2
+```
+You should get about 
+
+SQL joins allow you to merge the data from two tables. We can "join" the AST table data from the above query to the MicroBIGG-E table to identify the isolates that don't have a carbapenem resistance gene or point mutation?
+
+```SQL
+select ast.target_acc, ast.biosample_acc, ast.antibiotic, ast.measurement_sign, ast.mic
+from `ncbi-pathogen-detect.pdbrowser.ast` ast
+
+left join `ncbi-pathogen-detect.pdbrowser.microbigge` mb -- all rows from ast and any matching rows from mb
+  on mb.target_acc = ast.target_acc
+  and mb.subclass = 'CARBAPENEM'
+
+where ast.antibiotic = 'meropenem'
+and ast.mic >= 2
+
+and mb.subclass is NULL -- no rows from mb match the requirements for the join
+```
+
+## 9. Find all carbapenem resistant isolates with no carbapenem resistance elements identified by AMRFinderPlus
 
 ```SQL
 SELECT isolates.target_acc,

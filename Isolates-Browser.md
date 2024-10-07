@@ -3,7 +3,10 @@ Historically, identifying tobramycin resistance in _Acinetobacter baumannii_ has
 Login to NCBI account if you have not already done so. This is necessary to be able to do some of the exercises below.
 
 * Go to Isolates Browser: [[https://www.ncbi.nlm.nih.gov/pathogens/isolates/]]
-* Use command: `AST_phenotypes:tobramycin=R AND (AST_phenotypes:tobramycin=I OR AST_phenotypes:tobramycin=S)`
+* Use command: 
+```
+AST_phenotypes:tobramycin=R AND (AST_phenotypes:tobramycin=I OR AST_phenotypes:tobramycin=S)
+```
 * Link: [[https://www.ncbi.nlm.nih.gov/pathogens/isolates/#AST_phenotypes:tobramycin=R%20AND%20(AST_phenotypes:tobramycin=I%20OR%20AST_phenotypes:tobramycin=S)]]
 ![](https://github.com/ncbi/workshop-asm-ngs-2024/blob/main/images/IsolatesBrowserimage1-1v1.png)
 * Go to Filters (will insert image)

@@ -24,7 +24,7 @@
 - [[Using SRAToolkit to retrieve Data]]
 - [[Examining Assemblies from SRA Normalized and Lite Format Files]]
 
-## 4 Some Useful Links
+## [4 Some Useful Links](https://github.com/ncbi/workshop-asm-ngs-2024/wiki/4.-Some-Useful-Links)
 
 -------------------------
 # Don't have a cloud account?

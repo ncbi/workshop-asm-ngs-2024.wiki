@@ -1,3 +1,7 @@
+# Using SRAToolkit to get a FASTQ file
+
+
+-----------------------------------
 # Generally for most machines where fastq is the expected output we would recommend using prefetch then fasterq-dump.
 prefetch <accession>
 - if wanting to force a specific version of the run you can configure the toolkit to prefer full quality or reduced quality with vdb-config

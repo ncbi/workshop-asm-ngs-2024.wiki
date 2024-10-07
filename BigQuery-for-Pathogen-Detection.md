@@ -49,3 +49,4 @@ select count(distinct(biosample_acc)) from `ncbi-pathogen-detect.pdbrowser.micro
 
 ![Enter the query and press Run](bigquery_example_first_query.png "Don't forget to press Run")
 
+# For more information on using BigQuery and SQL see our [Useful links page](4.-Some-Useful-Links)

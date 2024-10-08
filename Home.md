@@ -17,6 +17,7 @@
   - [[Exercises|PD BQ exercises]]
 
 ## 2 Datasets
+- [[[2.1 NCBI Datasets: an overview]]
 
 ## 3 SRA
 - [[Searching SRA via the Web]]

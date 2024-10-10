@@ -5,9 +5,11 @@ These are live data, so the numbers here could change as isolates are added to t
 ** NEEDS UPDATE**
 SQL tutorials, you can google
 If you need an introduction to BigQuery https://cloud.google.com/bigquery/docs/introduction-sql
-Gemini - 
+Gemini can be handy to ask questions about BigQuery also.
 
 ## 1. How many _Acinetobacter baumannii_ are there in the Isolates Browser
+
+We can count rows very easily using standard SQL. The only thing that is different is the way tables are referred to with "backticks" around the address of the table. 
 
 ```SQL
 select count(1) 
@@ -18,6 +20,8 @@ where taxgroup_name = 'Acinetobacter baumannii'
 You should get a number ~ 36,000
 
 ## 2. How many of those _A. baumannii_ have public assemblies?
+
+Since not all of the isolates in the Pathogen Detection system have public assemblies in GenBank we can count just the ones that do.
 
 ```SQL
 select count(1)
@@ -30,6 +34,8 @@ You should get a number ~ 30,000
 
 ## 3. How many have AST results for tobramycin?
 
+In order to search repeated record fields like 'AST_phenotypes' we have to use a slightly different technique such as the unnest function which expands the contents of that field into its own table with each row including one row or group of elements from the AST_phenotypes field.
+
 ```SQL
 select count(1)
 from `ncbi-pathogen-detect.pdbrowser.isolates` i
@@ -40,9 +46,11 @@ and (select count(1)
     where antibiotic like 'tobramycin' ) >=1
 ```
 
-I got 811 at the time of writing this
+I got 811 at the time of writing this. A far smaller number than the number of i_A. baumannii_ isolates.
 
 ## 4. How many have AST results for tobramycin that conflict?
+
+Some submitters have run their isolates through multiple phenotyping platforms and have submitted multiple different AST test results for the isolates. How often do different platformst give different results?
 
 The AST browser has data from antibiotic susceptibility tests (AST), including several tests of the drug meropenem. We can search that table and "join" it with itself to identify isolates with conflicting data.
 
@@ -60,7 +68,7 @@ join `ncbi-pathogen-detect.pdbrowser.ast` ast2
 
 ## 5. Take a look at the MICs for results that conflict
 
-The same thing as above, just looking at the data
+Very similar to the query above, but this time we want to take a look at the raw data. Looking at the data to see if it makes sense is often a part of good research.
 
 ```SQL
 select distinct ast1.target_acc, ast1.biosample_acc, ast1.phenotype, 
@@ -80,6 +88,8 @@ order by ast1.biosample_acc, ast1.mic, ast1.platform
 
 MIC cutoffs can change, and submitters may make mistakes. As of 2023, the CLSI cutoff MIC for tobramycin resistance in Pseudomonas aeruginosa is 8 μg/mL. This means that isolates with a MIC of 8 μg/mL or higher are considered resistant to tobramycin.
 
+What are the MICs for "resistant" isolates?
+
 ```SQL
 select mic, count(1), standard
 from `ncbi-pathogen-detect.pdbrowser.ast`
@@ -91,6 +101,8 @@ order by mic
 ```
 
 ## 7. What MICs do people call susceptible and resistant for tobramycin?
+
+Adding the phenotype to the `group by` clause and removing resistant phenotype as a requirement allows us to view what people call different MICs.
 
 ```SQL
 select mic, phenotype, count(1), standard

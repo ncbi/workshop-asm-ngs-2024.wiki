@@ -26,7 +26,7 @@
 - [[3.3 Using SRAToolkit to retrieve Data]]
 - [[3.4 Examining Assemblies from SRA Normalized and Lite Format Files]]
 
-## [[4 Some Useful Links]]
+## [[4. Some Useful Links]]
 
 -------------------------
 # Don't have a cloud account?

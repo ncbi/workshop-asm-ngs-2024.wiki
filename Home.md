@@ -18,12 +18,13 @@
 - [Useful links for more information](4.-Some-Useful-Links#pathogen-detection)
 
 ## 2 Datasets
+- [[2.1 NCBI Datasets: an overview]]
 
 ## 3 SRA
-- [[Searching SRA via the Web]]
-- [[Searching SRA via GCP BigQuery]]
-- [[Using SRAToolkit to retrieve Data]]
-- [[Examining Assemblies from SRA Normalized and Lite Format Files]]
+- [[3.1 Searching SRA via the Web]]
+- [[3.2 Searching SRA via GCP BigQuery]]
+- [[3.3 Using SRAToolkit to retrieve Data]]
+- [[3.4 Examining Assemblies from SRA Normalized and Lite Format Files]]
 
 ## [[4 Some Useful Links]]
 

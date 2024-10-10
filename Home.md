@@ -1,3 +1,4 @@
+Welcome to the wiki for the 2024 ASM NGS Workshop host by NCBI. Below, please find an outline of the workshop with links to materials for individual workshop components. Please also find materials from our workshop as part of ASM NGS 2022 [here](https://github.com/ncbi/workshop-asm-ngs-2022/wiki)
 
 # Workshop goals
 

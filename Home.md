@@ -1,8 +1,13 @@
 
 # Workshop goals
 
+- Demonstrate use of GCP BigQuery in the Google Cloud Console to interrogate NCBI data
+- Demonstrate use of NCBI Datasets and Dataformat CLIs
+- Demonstrate how to retrieve SRA Normalized and SRA Lite format files and their differences
+
 ---------------
 # Workshop
+
 ## [0 Set-up](https://github.com/ncbi/workshop-asm-ngs-2024/wiki/0.-Set%E2%80%90up)
 
 ## 1 [NCBI Pathogen Detection](https://www.ncbi.nlm.nih.gov/pathogens/)

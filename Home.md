@@ -14,7 +14,7 @@
   - genes_on_contig
 - Accessing NCBI Pathogen Detection data using BigQuery in Google Cloud
   - Get started with [[1d BigQuery for Pathogen Detection]]
-  - [[1e Exercises|1e PD BQ exercises]]
+  - [[1e BigQuery Exercises|1e PD BQ exercises]]
 - [Useful links for more information](4.-Some-Useful-Links#pathogen-detection)
 
 ## 2 Datasets

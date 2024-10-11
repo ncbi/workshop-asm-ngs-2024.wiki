@@ -26,6 +26,7 @@ Welcome to the wiki for the 2024 ASM NGS Workshop host by NCBI. Below, please fi
 ## 2 Datasets
 - [[2.1 NCBI Datasets: an overview]]
 - [[2.2 Retrieving bacterial data and metadata using datasets]]
+- [[2.3 Retrieving genome information for Dengue virus]]
 
 ## 3 SRA
 - [[3.1 Searching SRA via the Web]]

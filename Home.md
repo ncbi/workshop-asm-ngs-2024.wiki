@@ -20,7 +20,7 @@ Welcome to the wiki for the 2024 ASM NGS Workshop host by NCBI. Below, please fi
   - genes_on_contig
 - Accessing NCBI Pathogen Detection data using BigQuery in Google Cloud
   - Get started with [[1.5 BigQuery for Pathogen Detection]]
-  - [[1.6 BigQuery Exercises|1e PD BQ exercises]]
+  - [[1.6 BigQuery Exercises|1.6 PD BQ exercises]]
 - [Useful links for more information](4.-Some-Useful-Links#pathogen-detection)
 
 ## 2 Datasets

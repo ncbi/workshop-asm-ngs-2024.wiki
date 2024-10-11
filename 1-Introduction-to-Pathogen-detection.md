@@ -16,3 +16,5 @@ In this workshop we will be giving you a brief introduction to Pathogen Detectio
 - Know how to run simple queries against Pathogen Detection Data in BigQuery
 
 **Note:** These exercises use live data, so the numbers here could change as isolates are added to the system or withdrawn by submitters.
+
+Introduction [PowerPoint slides](ASM-NGS-Pathogen-intro.pptx)

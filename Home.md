@@ -15,8 +15,8 @@ Welcome to the wiki for the 2024 ASM NGS Workshop host by NCBI. Below, please fi
 
 - [[1.1 Introduction to Pathogen Detection]]
 - [[1.2 Isolates Browser]]
-- [1.3 E. coli resistant to meropenem-AST Browser](1b-E.-coli-resistant-to-meropenem‐Antibiotic-Susceptibility-Test-(AST)-Browser)
-- [1.4 MicroBIGG-E](1c-MicroBIGG-E)
+- [1.3 E. coli resistant to meropenem-AST Browser](https://github.com/ncbi/workshop-asm-ngs-2024/wiki/1.3-E.-coli-resistant-to-meropenem%E2%80%90Antibiotic-Susceptibility-Test-(AST)-Browser)
+- [1.4 MicroBIGG-E](https://github.com/ncbi/workshop-asm-ngs-2024/wiki/1.4-MicroBIGG-E)
   - genes_on_contig
 - Accessing NCBI Pathogen Detection data using BigQuery in Google Cloud
   - Get started with [[1.5 BigQuery for Pathogen Detection]]

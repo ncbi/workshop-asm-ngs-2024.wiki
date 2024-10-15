@@ -2,6 +2,7 @@ Welcome to the wiki for the 2024 ASM NGS Workshop host by NCBI. Below, please fi
 
 # Workshop goals
 
+- Demonstrate use of Pathogen Detection browsers
 - Demonstrate use of GCP BigQuery in the Google Cloud Console to interrogate NCBI data
 - Demonstrate use of NCBI Datasets and Dataformat CLIs
 - Demonstrate how to retrieve SRA Normalized and SRA Lite format files and their differences
